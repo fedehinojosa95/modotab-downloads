@@ -1,8 +1,8 @@
-version: 1.0.353
+version: 1.0.352
 files:
-  - url: modotab-pos-1.0.353.exe
-    sha512: LUo2wnLxoUhBczieRcHp1iAHmx0eqJLimQSyoPUg7LPZ5KxjhZNtoQjljCVAqnQ2KRZCGsPHBqNEykdP3qGWtw==
-    size: 90462461
-path: modotab-pos-1.0.353.exe
-sha512: LUo2wnLxoUhBczieRcHp1iAHmx0eqJLimQSyoPUg7LPZ5KxjhZNtoQjljCVAqnQ2KRZCGsPHBqNEykdP3qGWtw==
-releaseDate: '2026-12-22T07:55:55.621Z'
+  - url: modotab-pos-1.0.352.exe
+    sha512: Xw3cARBm4/ArfPs8FYZPGBrBOc+Ee7rdbgbZLvHjIiyWtOESchyScPq0j8saXeD9h43A4v5nLnFZTcLUSpOa1g==
+    size: 90458801
+path: modotab-pos-1.0.352.exe
+sha512: Xw3cARBm4/ArfPs8FYZPGBrBOc+Ee7rdbgbZLvHjIiyWtOESchyScPq0j8saXeD9h43A4v5nLnFZTcLUSpOa1g==
+releaseDate: '2026-12-20T01:38:44.609Z'
